@@ -227,7 +227,6 @@
   <block id="c7f5c1a75acc58c6f004efc0ce1eba09" category="list-text">*Allegato (facoltativo)*: carica fino a cinque allegati, uno alla volta.</block>
   <block id="bfa80e7aaad6da353b431bff3a0e12d6" category="paragraph">Gli allegati sono limitati a 25 MB per file. Sono supportate le seguenti estensioni di file: txt, log, pdf, jpg/jpeg, rtf, doc/docx, xls/xlsx e csv.</block>
   <block id="baaf0e61add7d12cf8d12e023d5aef18" category="inline-image-macro">Uno screenshot del modulo Crea un caso che consente di creare un caso con il supporto NetApp .</block>
-  <block id="77c89527ec8a9f89b24c5579d19b3b4b" category="paragraph"><block ref="77c89527ec8a9f89b24c5579d19b3b4b" category="inline-image-macro-rx" type="image"></block></block>
   <block id="bd965e38a0c9cf27aa1bde099308e23f" category="paragraph-title">Dopo aver finito</block>
   <block id="18f487556417bb6d9721a7005ae097c9" category="paragraph">Apparirà una finestra pop-up con il numero del tuo caso di supporto. Uno specialista del supporto NetApp esaminerà il tuo caso e ti contatterà al più presto.</block>
   <block id="0ff9b4b8684b9e03c9c1e1320935eae3" category="paragraph">Per una cronologia dei tuoi casi di supporto, puoi selezionare *Impostazioni &gt; Cronologia* e cercare le azioni denominate "crea caso di supporto". Un pulsante all'estrema destra consente di espandere l'azione per visualizzarne i dettagli.</block>
@@ -253,9 +252,7 @@
   <block id="059e856250b59be3069246887b74a23c" category="list-text">Modifica l'intervallo di date scegliendo un intervallo di date esatto o un intervallo di tempo diverso.</block>
   <block id="a1bb576be9e5a356290f231efb51b3f5" category="list-text">Filtra il contenuto delle colonne.</block>
   <block id="1c6ea5ef583389e18e7d7bda70beaa71" category="inline-image-macro">L'icona più che appare nella tabella</block>
-  <block id="8ac6be88c1aa79062825a147fb263b0e" category="list-text">Modifica le colonne che appaiono nella tabella selezionando<block ref="500a336e7ba1c54bcffba4e27bda4eb6" category="inline-image-macro-rx" type="image"></block> e quindi scegli le colonne che desideri visualizzare.</block>
   <block id="ad0ae9ea1f2e8d973a9a0f6bb169f494" category="inline-image-macro">Un'icona con tre punti che appare nell'ultima colonna della tabella</block>
-  <block id="049b7b9fab1242f5e715952973c9474d" category="list-text">Gestisci un caso esistente selezionando<block ref="7381d9baeaf62eb099ce84f1a21ed5ca" category="inline-image-macro-rx" type="image"></block> e selezionando una delle opzioni disponibili:</block>
   <block id="6d9dd74e7709ef802d299966f7898f6b" category="list-text">*Visualizza caso*: visualizza i dettagli completi su un caso specifico.</block>
   <block id="8e6b52a532a4fbbfc98dca3ebfa5f1e6" category="list-text">*Aggiorna note sul caso*: fornisci ulteriori dettagli sul tuo problema o seleziona *Carica file* per allegare fino a un massimo di cinque file.</block>
   <block id="bb6d5d351525342dd6b3cf4d15b6f298" category="list-text">*Chiudi caso*: fornisci i dettagli sul motivo per cui stai chiudendo il caso e seleziona *Chiudi caso*.</block>
@@ -468,7 +465,6 @@
   <block id="44a722c1e42cdb4002c75bb29403670b" category="section-title">Opzione di rilevamento singolo dalla console BlueXP</block>
   <block id="7023e56782327af6f409e1889ae33345" category="paragraph">Quando si rileva un cluster ONTAP on-prem dalla console BlueXP , verrà visualizzata un'unica opzione:</block>
   <block id="d70ed695b081fff2505f285b0540727b" category="inline-image-macro">Uno screenshot che mostra l'opzione Discover on-premises ONTAP disponibile durante la creazione di un ambiente di lavoro</block>
-  <block id="16f044147dbed62a5d79cc67ff4c4e12" category="paragraph"><block ref="16f044147dbed62a5d79cc67ff4c4e12" category="inline-image-macro-rx" type="image"></block></block>
   <block id="3d85937cd401956877664b5f7128cc5d" category="paragraph">In precedenza, esistevano flussi separati per la scoperta diretta e per la scoperta con un connettore.  Entrambe le opzioni sono ancora disponibili, ma unite in un unico flusso.</block>
   <block id="251a667be8662557b7aba30c53380da3" category="paragraph">Quando si avvia il processo di rilevamento, BlueXP rileva il cluster come segue:</block>
   <block id="02067bb3de9c60175abe8c4b7d81c3c2" category="list-text">Se si dispone di un connettore attivo che ha una connessione al cluster ONTAP , BlueXP utilizzerà tale connettore per rilevare e gestire il cluster.</block>
@@ -488,18 +484,15 @@
   <block id="ee1ef6cf0f3971b44eb2abcac958fb8d" category="section-title">Volumi FlexGroup</block>
   <block id="c712ad51a932168a912654cc42bbce87" category="paragraph">Per i cluster ONTAP locali rilevati tramite un connettore, la vista Standard in BlueXP ora mostra i volumi FlexGroup creati tramite System Manager o ONTAP CLI.  È inoltre possibile gestire questi volumi clonandoli, modificandone le impostazioni, eliminandoli e altro ancora.</block>
   <block id="2907843476579cb2696e8e0e783a2a07" category="inline-image-macro">Uno screenshot che mostra un volume FlexGroup nella pagina Volumi per un cluster ONTAP on-prem.</block>
-  <block id="dc5b52fbc51f76a35c3e45df4d428946" category="paragraph"><block ref="dc5b52fbc51f76a35c3e45df4d428946" category="inline-image-macro-rx" type="image"></block></block>
   <block id="1c081854506aed2f757f753e779bc45f" category="paragraph">BlueXP non supporta la creazione di volumi FlexGroup .  Sarà necessario continuare a utilizzare System Manager o la CLI per creare volumi FlexGroup .</block>
   <block id="f7ba76d5c9beab0576f118a6254843e9" category="section-title">18 settembre 2022</block>
   <block id="c8328d07fc05c4708c68f547ce6f5e77" category="section-title">Nuova pagina Panoramica</block>
   <block id="8e41db9b51f790909ef80a064153f722" category="paragraph">Abbiamo introdotto una nuova pagina Panoramica per fornire dettagli chiave su un cluster ONTAP locale.  Ad esempio, ora è possibile visualizzare dettagli quali l'efficienza dello storage, la distribuzione della capacità e le informazioni di sistema.</block>
   <block id="d35ea0fa6a3d81047f0a36a7dfac1c07" category="paragraph">È inoltre possibile visualizzare i dettagli sull'integrazione con altri servizi BlueXP che consentono la suddivisione in livelli dei dati, la replica dei dati e i backup.</block>
   <block id="fba766c98683be4af93f93b5d7909f1e" category="inline-image-macro">Uno screenshot che mostra la pagina Panoramica per un cluster ONTAP on-prem.</block>
-  <block id="78b1fedbe8da959c777a0ee21f8ffd2b" category="paragraph"><block ref="78b1fedbe8da959c777a0ee21f8ffd2b" category="inline-image-macro-rx" type="image"></block></block>
   <block id="c76ff3fb4e35074fc6f04c1cb8ea02af" category="section-title">Pagina Volumi riprogettata</block>
   <block id="99cbfcbab5c608668044fc3849d8db46" category="paragraph">Abbiamo riprogettato la pagina Volumi per fornire un riepilogo dei volumi presenti in un cluster.  Il riepilogo mostra il numero totale di volumi, la quantità di capacità fornita, la capacità utilizzata e riservata e la quantità di dati suddivisi in livelli.</block>
   <block id="2f82cdfc06b6747c85937b5cceabaaee" category="inline-image-macro">Uno screenshot che mostra la pagina Volumi per un cluster ONTAP on-prem.</block>
-  <block id="c88a605be9a3ab0b60a88e3190ea5a35" category="paragraph"><block ref="c88a605be9a3ab0b60a88e3190ea5a35" category="inline-image-macro-rx" type="image"></block></block>
   <block id="f8b475a3fefebada77a30229238d0a1a" category="section-title">7 giugno 2022</block>
   <block id="ffe3ec3b5faef58a758d9449470882a0" category="section-title">Nuova vista avanzata</block>
   <block id="5549a52d6578bcb66138c7319ef4ea11" category="paragraph">Se è necessario eseguire una gestione avanzata di un cluster ONTAP on-premise, è possibile farlo utilizzando ONTAP System Manager, un'interfaccia di gestione fornita con un sistema ONTAP .  Abbiamo incluso l'interfaccia di System Manager direttamente all'interno di Cloud Manager, così non dovrai uscire da Cloud Manager per una gestione avanzata.</block>
@@ -556,9 +549,16 @@
   <block id="2ddee4e80b9a154cfc971c7cf4848736" category="section-title">Visualizza i dettagli della licenza e del contratto</block>
   <block id="2727f68982ff25e8b3c57e026120561d" category="section-title">08 dicembre 2025</block>
   <block id="426c031f387e762bb968fd54671cf5a6" category="paragraph">Direttiva non risolta in &lt;stdin&gt; - include::_whatsnew/2025-12-08.adoc[]</block>
-  <block id="38fc1b337c0ea26463916fc2913205c1" category="paragraph"><block ref="38fc1b337c0ea26463916fc2913205c1" category="inline-image-macro-rx" type="image"></block></block>
-  <block id="7019a39846e9a2c7f7a80eaba91e4a41" category="paragraph"><block ref="7019a39846e9a2c7f7a80eaba91e4a41" category="inline-image-macro-rx" type="image"></block></block>
-  <block id="1d593c3f7480ada9580d93cd753c3f93" category="paragraph">Si tratta di un ID generato dal sistema che corrisponde al tuo indirizzo email. Nella pagina *Gestione NSS*, puoi visualizzare il tuo indirizzo email dal <block ref="5444f6f0c3983523c8933a1864b2b390" category="inline-image-macro-rx" type="image"></block> menu.</block>
-  <block id="872eaae7deb6035c20f9bfe6deefd03d" category="list-text">Se dovessi mai aver bisogno di aggiornare i token delle tue credenziali di accesso, c'è anche un'opzione *Aggiorna credenziali* nel menu <block ref="5444f6f0c3983523c8933a1864b2b390" category="inline-image-macro-rx" type="image"></block>.</block>
   <block id="0e73bcc1150ea290623f3baa4a8d76c6" category="summary">Puoi visualizzare i dettagli del contratto per ciascuno dei tuoi cluster ONTAP on-premises dalla pagina Abbonamenti e licenze.</block>
+  <block id="6a01d74a3f012349cadafc7f0c97c86d" category="paragraph"><block ref="6a01d74a3f012349cadafc7f0c97c86d" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="e461a14ef18284f75a2b6063d614da64" category="list-text">Modifica le colonne visualizzate nella tabella selezionando <block ref="561341289de713dd5ea2cd49d1743cab" category="inline-image-macro-rx" type="image"></block> e scegliendo le colonne che desideri visualizzare.</block>
+  <block id="cb70a108f4a6413201209cb4b6024938" category="list-text">Gestisci un caso esistente selezionando <block ref="babe7781192bcd33c63a8532a0937e8b" category="inline-image-macro-rx" type="image"></block> e selezionando una delle opzioni disponibili:</block>
+  <block id="9c0825883c050c64e9b59af470120939" category="paragraph"><block ref="9c0825883c050c64e9b59af470120939" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="357be4e47fe6e7132dca092006062510" category="paragraph"><block ref="357be4e47fe6e7132dca092006062510" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="848755f433bd66788db4d5c6e554252d" category="paragraph">Si tratta di un ID generato dal sistema che corrisponde al tuo indirizzo email. Nella pagina *Gestione NSS*, puoi visualizzare il tuo indirizzo email dal <block ref="6a3f89871d33c6cbc194f4f6a8275a65" category="inline-image-macro-rx" type="image"></block> menu.</block>
+  <block id="5c680c883d2069f8039766ada41f7c1f" category="list-text">Se dovessi mai aver bisogno di aggiornare i token delle tue credenziali di accesso, c'è anche un'opzione *Aggiorna credenziali* nel menu <block ref="6a3f89871d33c6cbc194f4f6a8275a65" category="inline-image-macro-rx" type="image"></block>.</block>
+  <block id="e39195169f79da1d54d0c0725b411440" category="paragraph"><block ref="e39195169f79da1d54d0c0725b411440" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="9a520156636a3301aa28c10da0ea884c" category="paragraph"><block ref="9a520156636a3301aa28c10da0ea884c" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="e3248824c258185e84c7d26ae052fe6a" category="paragraph"><block ref="e3248824c258185e84c7d26ae052fe6a" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="5718dd9990408465272ece5bca67a728" category="paragraph"><block ref="5718dd9990408465272ece5bca67a728" category="inline-image-macro-rx" type="image"></block></block>
 </blocks>

@@ -161,7 +161,7 @@ NOTE: Se _non_ si dispone di un connettore, non è possibile effettuare aggiorna
 
 Quando si rileva un cluster ONTAP on-prem dalla console BlueXP , verrà visualizzata un'unica opzione:
 
-image:https://raw.githubusercontent.com/NetAppDocs/storage-management-ontap-onprem/main/media/screenshot-discover-on-prem-ontap.png["Uno screenshot che mostra l'opzione Discover on-premises ONTAP disponibile durante la creazione di un ambiente di lavoro"]
+image:screenshot-discover-on-prem-ontap.png["Uno screenshot che mostra l'opzione Discover on-premises ONTAP disponibile durante la creazione di un ambiente di lavoro"]
 
 In precedenza, esistevano flussi separati per la scoperta diretta e per la scoperta con un connettore.  Entrambe le opzioni sono ancora disponibili, ma unite in un unico flusso.
 
@@ -208,7 +208,7 @@ https://docs.netapp.com/us-en/storage-management-ontap-onprem/task-discovering-o
 
 Per i cluster ONTAP locali rilevati tramite un connettore, la vista Standard in BlueXP ora mostra i volumi FlexGroup creati tramite System Manager o ONTAP CLI.  È inoltre possibile gestire questi volumi clonandoli, modificandone le impostazioni, eliminandoli e altro ancora.
 
-image:https://raw.githubusercontent.com/NetAppDocs/storage-management-ontap-onprem/main/media/screenshot-flexgroup-volumes.png["Uno screenshot che mostra un volume FlexGroup nella pagina Volumi per un cluster ONTAP on-prem."]
+image:screenshot-flexgroup-volumes.png["Uno screenshot che mostra un volume FlexGroup nella pagina Volumi per un cluster ONTAP on-prem."]
 
 BlueXP non supporta la creazione di volumi FlexGroup .  Sarà necessario continuare a utilizzare System Manager o la CLI per creare volumi FlexGroup .
 
@@ -226,7 +226,7 @@ Abbiamo introdotto una nuova pagina Panoramica per fornire dettagli chiave su un
 
 È inoltre possibile visualizzare i dettagli sull'integrazione con altri servizi BlueXP che consentono la suddivisione in livelli dei dati, la replica dei dati e i backup.
 
-image:https://raw.githubusercontent.com/NetAppDocs/storage-management-ontap-onprem/main/media/screenshot-overview.png["Uno screenshot che mostra la pagina Panoramica per un cluster ONTAP on-prem."]
+image:screenshot-overview.png["Uno screenshot che mostra la pagina Panoramica per un cluster ONTAP on-prem."]
 
 
 
@@ -235,7 +235,7 @@ image:https://raw.githubusercontent.com/NetAppDocs/storage-management-ontap-onpr
 
 Abbiamo riprogettato la pagina Volumi per fornire un riepilogo dei volumi presenti in un cluster.  Il riepilogo mostra il numero totale di volumi, la quantità di capacità fornita, la capacità utilizzata e riservata e la quantità di dati suddivisi in livelli.
 
-image:https://raw.githubusercontent.com/NetAppDocs/storage-management-ontap-onprem/main/media/screenshot-volumes.png["Uno screenshot che mostra la pagina Volumi per un cluster ONTAP on-prem."]
+image:screenshot-volumes.png["Uno screenshot che mostra la pagina Volumi per un cluster ONTAP on-prem."]
 
 
 
